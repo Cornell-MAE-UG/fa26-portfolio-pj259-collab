@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Pokkrit Jeerapat> - Curriculum Vitae
+title: Pokkrit Jeerapat - Curriculum Vitae
 permalink: /cv/
 ---
 ## Curriculum Vitae
