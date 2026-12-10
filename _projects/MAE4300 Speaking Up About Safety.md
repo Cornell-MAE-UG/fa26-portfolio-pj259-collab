@@ -3,7 +3,7 @@ layout: project
 title: "MAE4300 — Speaking Up About Safety: The Boeing 737 MAX Case"
 description: Class essay
 technologies: [Engineering Ethics, Technical Writing]
-image: /assets/images/MAE4300_737.jpg
+image: https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737-8_MAX_N8704Q_rotated.jpg?width=1600
 ---
 ## Who Should Have Brought the MCAS Up? Engineering Responsibility in the Boeing 737 MAX Case
 
@@ -52,3 +52,5 @@ Boeing engineers who had evidence of serious MCAS problems should have raised it
 [4] American Society of Mechanical Engineers (ASME), *Code of Ethics of Engineers*, ASME Policy P-15.7, 2021.
 
 [5] Federal Aviation Administration (FAA), *Summary of the FAA's Review of the Boeing 737 MAX*, 2020.
+
+*Photo: Boeing 737-8 MAX N8704Q at Farnborough Airshow 2016, by pjs2005, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_N8704Q_rotated.jpg), licensed [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
