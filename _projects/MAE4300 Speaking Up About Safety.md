@@ -3,6 +3,7 @@ layout: project
 title: "MAE4300 — Speaking Up About Safety: The Boeing 737 MAX Case"
 description: Class essay
 technologies: [Engineering Ethics, Technical Writing]
+image_layout: wide
 image: https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_737-8_MAX_N8704Q_rotated.jpg?width=1600
 ---
 ## Who Should Have Brought the MCAS Up? Engineering Responsibility in the Boeing 737 MAX Case

@@ -200,4 +200,13 @@ footer {
   transform: translateX(-4px);
 }
 
-
+// Full-width project image with the text starting underneath it
+// (enabled per project with `image_layout: wide` in the front matter)
+.project-image.project-image-wide {
+  float: none;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0 30px 0;
+}
