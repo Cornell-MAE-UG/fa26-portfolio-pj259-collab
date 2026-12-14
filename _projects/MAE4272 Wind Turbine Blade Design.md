@@ -6,14 +6,26 @@ technologies: [Blade Element Momentum (BEM) Modeling, NeuralFoil, Wind Tunnel Te
 image_layout: wide
 image: /assets/images/MAE4272_power_curves.png
 ---
-## Executive Summary
+*Figure 1: Measured power curves at six wind speeds. Stars mark peak power and its tip-speed ratio (λ).*
 
-We designed three blades for a fixed-speed, 7 inches radius wind turbine tested in the Big Blue wind tunnel, to maximize power averaged over a Weibull wind (k = 5, c = 5 m/s) within a 6 inches span, a 2000 rpm ceiling, a 2 inches axial envelope and the 35 mN·m rating of the B5Z magnetic particle brake.
+## Project Overview
 
-A blade element momentum (BEM) model with airfoiltools.com polars, extended below Reynolds number 50,000 with NeuralFoil, set every dimension. We designed for the energy-weighted wind speed of 5.35 m/s, at 1400 rpm (tip-speed ratio λ = 4.87), which is 3% below the predicted power peak to keep a 1.55 margin on brake torque. Twist angle follows the Schmitz optimum minus a 5.5° angle of attack (31.3° to 2.2°). The symmetric NACA 0012 suits the operating Reynolds numbers of 17,000 to 34,000. A linear taper from 1.70 to 0.72 inches was designed based on brake torque with a safety factor of 1.5. The model predicted a peak power coefficient Cp = 0.31 and an expected power of 1.62 W.
+For MAE 4272 (Fluids & Heat Transfer Laboratory), our team was asked to design the three blades of a small fixed-speed wind turbine and prove the design in Cornell's Big Blue wind tunnel. The goal was to produce as much power as possible, averaged over a realistic spread of wind speeds (a Weibull distribution centered near 5 m/s). The challenge mirrors real small-turbine design: the blades had to fit a 6-inch span and a 2-inch clearance envelope, spin no faster than 2000 rpm, stay within the 35 mN·m torque rating of the test brake, and survive as 3D-printed resin parts.
 
-We recorded 86 points in brake-current sweeps at six tunnel speeds from 4.48 to 5.83 m/s. The blade met every geometric and structural constraint but not its performance prediction. Peak Cp was 0.095 to 0.16, about half the prediction, and it occurred at λ = 6.06 to 6.8 rather than 4.87. Under the constant-torque brake the rotor stopped below λ ≈ 6.4 on average, so it never ran slower than 1560 rpm, and the maximum torque was 9.3 mN·m against 22.6 mN·m predicted. Expected power at a fixed 2000 rpm is 0.46 to 0.74 W, 28 to 46% of the prediction.
+## Design Process
 
-All three discrepancies point to an airfoil that stalls earlier and has a lower lift-to-drag ratio than the extrapolated low-Reynolds polars assumed, with unmodeled drivetrain friction as a secondary factor. A second iteration would redesign around the measured optimum (λ ≈ 6.7, about 1900 rpm at 5.35 m/s), widen the chord into the unused torque margin while respecting the brake's 2 W thermal rating, and calibrate the airfoil model against these data.
+We built a blade element momentum (BEM) model to predict power for any blade shape, using published airfoil data extended to our low operating Reynolds numbers (17,000 to 34,000) with NeuralFoil. Three decisions defined the blade. We chose a symmetric NACA 0012 airfoil for stiffness and predictable behavior. We twisted the blade from 31.3° at the root to 2.2° at the tip so every section meets the wind at its best angle. We used a linear chord taper from 1.70 to 0.72 inches, sized to keep a 1.5 safety factor on brake torque. We designed for 1400 rpm at the energy-weighted wind speed of 5.35 m/s, where the model predicted a peak power coefficient of 0.31 and an expected power of 1.62 W.
+
+## Testing Summary
+
+We printed the blades in Accura 25 resin and ran brake-load sweeps at six tunnel speeds from 4.5 to 5.75 m/s, recording 86 data points of rotation rate, wind speed, torque and power. The blades met every geometric and structural requirement, but power fell short: the measured peak power coefficient was 0.095 to 0.16, about half the prediction, and peak power occurred at a higher tip-speed ratio (about 6.1 to 6.8) than the 4.87 we designed for. The data pointed to the cause: at these very low Reynolds numbers the real airfoil stalls earlier and produces less lift for its drag than the extrapolated airfoil data assumed. From this we laid out a second iteration: redesign around the measured optimum, widen the chord, reduce the pitch angles, and calibrate the model with our own test data.
+
+![Weibull wind distribution]({{ "/assets/images/MAE4272_weibull.png" | relative_url }}){: style="width:100%; border-radius:8px;"}
+
+*Figure 2: The Weibull wind distribution used to weight the design, showing how often the wind exceeds 4.3 m/s.*
+
+## My Contribution
+
+This was a team project. I took part in every design and testing session, contributed to the team's assignments and final report, and presented part of the project.
 
 [Read the full report]({{ "/assets/MAE4272_Report.pdf" | relative_url }}) in PDF format.
