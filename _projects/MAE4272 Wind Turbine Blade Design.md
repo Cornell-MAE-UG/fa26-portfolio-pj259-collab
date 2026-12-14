@@ -30,6 +30,6 @@ We printed the blades in Accura 25 resin and ran brake-load sweeps at six tunnel
 
 ## My Contribution
 
-This was a team project. I took part in every design and testing session, contributed to the team's assignments and final report, and presented part of the project.
+This was a three-person team project. I carried out the calculations that set the blade's dimensions, worked with my teammates to develop the wind tunnel testing protocol, and contributed throughout to analyzing the test data and results.
 
 [Read the full report]({{ "/assets/MAE4272_Report.pdf" | relative_url }}) in PDF format.
